@@ -93,8 +93,3 @@ Areas I'll like to focus on is mastering responsiveness through understanding an
 
 - Frontend Mentor Profile - [@danielbriggz](https://www.frontendmentor.io/profile/danielbriggz)
 - Twitter - [@danielbriggz](https://www.x.com/yourusername)
-
-
-## Acknowledgments
-
-I would like to thank [@zachgoll](https://www.frontendmentor.io/profile/zachgoll) for his patient tutorials.
